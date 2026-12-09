@@ -102,11 +102,13 @@
             ],
             "installUrl": "https://apps.apple.com/app/id6826582927",
             "featureList": [
-              "Paste MoMo SMS from MTN, Telecel, AirtelTigo",
+              "Paste MoMo SMS from MTN, Telecel, AirtelTigo, plus bank alert SMS",
+              "Capture or upload receipts and paste receipt text",
               "Multi-wallet balances for MoMo, bank, and cash",
               "Budgets and monthly insights",
               "PIN and biometric lock",
-              "Encrypted backups and CSV or PDF export",
+              "Encrypted local & Google Drive backups, CSV or PDF export",
+              "Custom wallets and subscription renewal reminders",
               "Offline-first ledger on device"
             ]
           },
@@ -159,7 +161,7 @@
                 "name": "How do backups and exports work?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "You create an encrypted backup file with a passphrase you choose, then share it yourself. CSV and PDF exports are files you save or share; raw MoMo SMS text is omitted from CSV."
+                  "text": "You create an encrypted backup file with a passphrase you choose, then share it yourself. With Premium, you can also sign in with Google to upload and restore encrypted backups in Google Drive’s private app folder — SikaLens never stores your passphrase. CSV and PDF exports are files you save or share; raw MoMo SMS text is omitted from CSV."
                 }
               },
               {
@@ -362,8 +364,8 @@
                 <strong>No cloud account</strong>
               </label>
               <p class="planner-note">
-                Optional Premium unlocks full history, every wallet, themes, export, and more reminders — billed through
-                the App Store or Google Play.
+                Optional Premium unlocks full history, every wallet, Google Drive backup, themes, export, and unlimited
+                renewal reminders — billed through the App Store or Google Play.
               </p>
               <div class="planner-actions">
                 <a class="btn-primary" href="#premium">See Premium</a>
@@ -524,14 +526,14 @@
       <section id="features" class="features reveal" aria-label="Features">
         <article class="feature">
           <div class="feature-copy">
-            <h3>Paste MoMo SMS</h3>
+            <h3>Paste MoMo &amp; bank SMS</h3>
             <p>
-              Drop in an MTN, Telecel, or AirtelTigo message. SikaLens reads amount, fee, and direction so you can save
-              the entry without retyping.
+              Drop in an MTN, Telecel, AirtelTigo, or bank alert message — or capture a receipt. SikaLens reads amount,
+              fee, and direction so you can save the entry without retyping.
             </p>
             <ul class="ticks">
-              <li>Works offline after install</li>
-              <li>Review fields before you save</li>
+              <li>Works offline after install — no bank login or inbox access</li>
+              <li>Snap or upload receipts, or paste receipt text</li>
               <li>Duplicate transaction IDs are ignored</li>
             </ul>
           </div>
@@ -631,6 +633,30 @@
             <h3>No cloud account</h3>
             <p>Nothing is uploaded to SikaLens servers. Your ledger lives in on-device storage.</p>
           </div>
+          <div>
+            <h3>Google Drive backup</h3>
+            <p>Optional Premium: upload or restore passphrase-encrypted backups in Drive’s private app folder.</p>
+          </div>
+          <div>
+            <h3>Custom wallets</h3>
+            <p>Create your own MoMo, bank, cash, or savings wallets with custom names and opening balances.</p>
+          </div>
+          <div>
+            <h3>Subscription reminders</h3>
+            <p>Track renewal dates and amounts for Spotify, Netflix, ChatGPT, and more before they bill.</p>
+          </div>
+          <div>
+            <h3>Bank SMS import</h3>
+            <p>Paste bank alert SMS you already received to log credits and debits — no bank login or inbox access.</p>
+          </div>
+          <div>
+            <h3>Receipt upload</h3>
+            <p>Snap a photo, upload from your gallery, or paste receipt text to record expenses on your device.</p>
+          </div>
+          <div>
+            <h3>Evening paste reminders</h3>
+            <p>Optional on-device nudge to paste your day’s MoMo and bank SMS before you forget.</p>
+          </div>
         </div>
       </section>
 
@@ -638,9 +664,9 @@
         <p class="section-kicker">Premium</p>
         <h2 id="premium-heading" class="section-title">Plans that unlock the full ledger</h2>
         <p class="section-lead">
-          Core MoMo and bank tracking stays free. Premium keeps longer history, every wallet, richer insights, themes,
-          and exports. Optional subscriptions are billed through Google Play or the App Store and renew until cancelled
-          in that store’s subscription settings.
+          Core MoMo and bank tracking stays free. Premium keeps longer history, every wallet, Google Drive backup,
+          richer insights, themes, unlimited renewal reminders, and exports. Optional subscriptions are billed through
+          Google Play or the App Store and renew until cancelled in that store’s subscription settings.
         </p>
 
         <ul class="premium-perks" aria-label="Premium benefits">
@@ -663,6 +689,14 @@
           <li>
             <strong>Export</strong>
             <span>PDF or Excel with date ranges — share or save on this phone.</span>
+          </li>
+          <li>
+            <strong>Google Drive backup</strong>
+            <span>Sign in with Google, then upload or restore an encrypted backup in Drive’s private app folder. Free still shares a local file.</span>
+          </li>
+          <li>
+            <strong>Unlimited renewal reminders</strong>
+            <span>Free tracks 2 (Spotify, ChatGPT, …). Premium tracks every subscription renewal.</span>
           </li>
         </ul>
 
@@ -762,10 +796,10 @@
             </p>
           </details>
           <details class="faq-item">
-            <summary>Which MoMo networks does it support?</summary>
+            <summary>Which MoMo networks and banks does it support?</summary>
             <p>
-              Paste SMS from MTN MoMo, Telecel Cash, and AirtelTigo Money. You can also track bank and cash wallets with
-              opening balances you set.
+              Paste SMS from MTN MoMo, Telecel Cash, AirtelTigo Money, and bank alert SMS you already received — or
+              capture and upload receipts. You can also track custom bank and cash wallets with opening balances you set.
             </p>
           </details>
           <details class="faq-item">
@@ -793,8 +827,10 @@
           <details class="faq-item">
             <summary>How do backups and exports work?</summary>
             <p>
-              You create an encrypted backup file with a passphrase you choose, then share it yourself. CSV and PDF exports
-              are files you save or share; raw MoMo SMS text is omitted from CSV.
+              You create an encrypted backup file with a passphrase you choose, then share it yourself. With Premium,
+              you can also sign in with Google to upload and restore encrypted backups in Google Drive’s private app
+              folder — SikaLens never stores your passphrase. CSV and PDF exports are files you save or share; raw MoMo
+              SMS text is omitted from CSV.
             </p>
           </details>
           <details class="faq-item">

@@ -248,37 +248,37 @@
         <span class="hero-blob hero-blob-2"></span>
 
         <article class="hero-float hero-float-tl">
-          <span class="hero-float-icon" aria-hidden="true">₵</span>
+          <span class="hero-float-icon hero-float-icon-momo" aria-hidden="true">₵</span>
           <div>
-            <strong>MoMo SMS</strong>
-            <small>Paste &amp; track</small>
+            <strong>MoMo &amp; bank</strong>
+            <small>Paste SMS to track</small>
           </div>
         </article>
         <article class="hero-float hero-float-tr">
-          <span class="hero-float-icon" aria-hidden="true">◫</span>
+          <span class="hero-float-icon hero-float-icon-wallet" aria-hidden="true">◫</span>
           <div>
-            <strong>Wallets</strong>
-            <small>MoMo, bank &amp; cash</small>
+            <strong>Multi-wallet</strong>
+            <small>All accounts synced</small>
           </div>
         </article>
         <article class="hero-float hero-float-bl">
-          <span class="hero-float-icon" aria-hidden="true">◎</span>
+          <span class="hero-float-icon hero-float-icon-budget" aria-hidden="true">◎</span>
           <div>
             <strong>Budgets</strong>
-            <small>Stay on plan</small>
+            <small>Category limits</small>
           </div>
         </article>
         <article class="hero-float hero-float-br">
-          <span class="hero-float-icon" aria-hidden="true">◉</span>
+          <span class="hero-float-icon hero-float-icon-insight" aria-hidden="true">◉</span>
           <div>
             <strong>Insights</strong>
-            <small>See where it goes</small>
+            <small>Monthly breakdown</small>
           </div>
         </article>
-        <article class="hero-float hero-float-chip">
+        <article class="hero-float hero-float-chip hero-float-chip-amount">
           <div>
-            <strong>+GH₵ 350</strong>
-            <small>Just saved</small>
+            <span class="hero-chip-label">Just received</span>
+            <strong>+GH₵ 857</strong>
           </div>
         </article>
 
@@ -294,14 +294,35 @@
       </div>
     </section>
 
+    <section class="trust-strip" aria-label="Why users trust SikaLens">
+      <div class="trust-strip-inner">
+        <div class="trust-stat">
+          <strong>100%</strong>
+          <span>Offline-first</span>
+        </div>
+        <div class="trust-stat">
+          <strong>0</strong>
+          <span>Cloud accounts</span>
+        </div>
+        <div class="trust-stat">
+          <strong>3</strong>
+          <span>MoMo networks</span>
+        </div>
+        <div class="trust-stat">
+          <strong>∞</strong>
+          <span>Wallets (Premium)</span>
+        </div>
+      </div>
+    </section>
+
     <main id="main" class="soft-band">
       <div class="soft-band-inner">
         <section id="what" class="solutions reveal" aria-labelledby="solutions-heading">
-          <h2 id="solutions-heading" class="solutions-title">Private money tools, made for you</h2>
+          <h2 id="solutions-heading" class="solutions-title">Smart money tools, made for Ghana</h2>
           <div class="solutions-grid">
             <article class="sol-card sol-card-mint">
-              <h3>MoMo tracking</h3>
-              <p>Paste MTN, Telecel, or AirtelTigo SMS and save the entry without retyping.</p>
+              <h3>MoMo &amp; bank tracking</h3>
+              <p>Paste MTN, Telecel, AirtelTigo or bank alert SMS — save entries without retyping.</p>
               <div class="sol-visual sol-visual-stack" aria-hidden="true">
                 <div class="sol-mini sol-mini-back">
                   <span class="sol-mini-label">SMS pasted</span>
@@ -309,39 +330,42 @@
                 </div>
                 <div class="sol-mini sol-mini-front">
                   <span class="sol-mini-label">Received</span>
-                  <strong class="sol-mini-amount">+GH₵ 350.00</strong>
+                  <strong class="sol-mini-amount">+GH₵ 857</strong>
+                  <span class="sol-mini-trend">↑ from Kwame</span>
                 </div>
               </div>
             </article>
             <article class="sol-card sol-card-sky">
-              <h3>Wallets</h3>
-              <p>Keep MoMo, bank, and cash books in sync with opening balances you set.</p>
-              <div class="sol-visual sol-visual-chart" aria-hidden="true">
-                <svg viewBox="0 0 220 90" width="220" height="90" focusable="false">
-                  <path
-                    d="M8 70 C40 66, 55 40, 80 48 S120 20, 150 28 S190 12, 212 18"
-                    fill="none"
-                    stroke="#0f6b73"
-                    stroke-width="3"
-                    stroke-linecap="round" />
-                  <path
-                    d="M8 70 C40 66, 55 40, 80 48 S120 20, 150 28 S190 12, 212 18 V90 H8 Z"
-                    fill="rgba(15,107,115,0.12)" />
-                  <circle cx="150" cy="28" r="5" fill="#0f6b73" />
-                </svg>
+              <h3>Multi-wallet balance</h3>
+              <p>Keep MoMo, bank, and cash books in sync — balances update with every entry.</p>
+              <div class="sol-visual sol-visual-wallets" aria-hidden="true">
+                <div class="sol-wallet-row">
+                  <span class="sol-wallet-icon sol-wallet-momo"></span>
+                  <div class="sol-wallet-info">
+                    <span>MTN MoMo</span>
+                    <strong>GH₵ 1,235</strong>
+                  </div>
+                </div>
+                <div class="sol-wallet-row">
+                  <span class="sol-wallet-icon sol-wallet-bank"></span>
+                  <div class="sol-wallet-info">
+                    <span>GCB Bank</span>
+                    <strong>GH₵ 4,520</strong>
+                  </div>
+                </div>
               </div>
             </article>
             <article class="sol-card sol-card-sand">
               <h3>Budgets &amp; insights</h3>
               <p>Set limits, page by month, and see where your GH₵ went — all on device.</p>
-              <div class="sol-visual" aria-hidden="true">
-                <div class="sol-mini sol-mini-front">
-                  <div class="sol-ring"></div>
-                  <div>
-                    <span class="sol-chip">Food 42%</span>
-                    <span class="sol-chip sol-chip-alt">Transport 28%</span>
-                  </div>
+              <div class="sol-visual sol-visual-insights" aria-hidden="true">
+                <div class="sol-insights-chart">
+                  <div class="sol-bar" style="--h: 65%"><span>Food</span></div>
+                  <div class="sol-bar sol-bar-alt" style="--h: 45%"><span>Trans</span></div>
+                  <div class="sol-bar" style="--h: 80%"><span>Bills</span></div>
+                  <div class="sol-bar sol-bar-alt" style="--h: 30%"><span>Other</span></div>
                 </div>
+                <p class="sol-insights-label">December spending</p>
               </div>
             </article>
           </div>
@@ -435,15 +459,17 @@
       </div>
     </section>
 
-    <div class="page-rest">
-      <section id="watch" class="watch reveal" aria-labelledby="watch-heading">
-        <p class="section-kicker">Demo</p>
-        <h2 id="watch-heading" class="section-title">See SikaLens in motion</h2>
-        <p class="section-lead">
-          A short how-to with voiceover — wallets, MoMo tracking, and the private ledger on your phone.
-        </p>
-
-        <figure class="watch-card watch-card-solo">
+    <section id="watch" class="watch-band reveal" aria-labelledby="watch-heading">
+      <div class="watch-band-inner">
+        <div class="watch-copy">
+          <p class="section-kicker">Demo</p>
+          <h2 id="watch-heading" class="section-title">See SikaLens in motion</h2>
+          <p class="section-lead">
+            A short how-to with voiceover — wallets, MoMo tracking, and the private ledger on your phone.
+          </p>
+          <a class="btn-primary" href="#get-app">Get the app</a>
+        </div>
+        <figure class="watch-video">
           <div class="watch-frame watch-frame-yt">
             <iframe
               class="watch-yt"
@@ -454,24 +480,43 @@
               referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen></iframe>
           </div>
-          <figcaption>How to use SikaLens</figcaption>
+          <figcaption>How to use SikaLens · 2 min</figcaption>
         </figure>
-      </section>
+      </div>
+    </section>
 
-      <section id="screenshots" class="shots reveal" aria-labelledby="shots-heading">
-        <p class="section-kicker">App screens</p>
-        <h2 id="shots-heading" class="section-title">SikaLens on iPhone</h2>
-        <p class="section-lead">
-          Real iPhone captures — PIN lock, home, activity, budgets, insights, settings, and wallets.
-        </p>
-        <p class="shot-hint">Drag or scroll sideways to browse</p>
-        <div class="shot-rail" role="list" tabindex="0" aria-label="SikaLens iPhone screenshots">
-          <figure class="shot-card" role="listitem">
-            <div class="shot-frame">
+    <div class="page-rest">
+
+      <section id="screenshots" class="shots-showcase reveal" aria-labelledby="shots-heading">
+        <div class="shots-header">
+          <p class="section-kicker">App screens</p>
+          <h2 id="shots-heading" class="section-title">Built for Ghana, designed for clarity</h2>
+          <p class="section-lead">
+            Real screenshots from iPhone and Android — PIN lock, home dashboard, activity, budgets, insights, and wallets.
+          </p>
+        </div>
+        <div class="shots-stage">
+          <figure class="shots-hero-phone">
+            <div class="shots-phone-bezel">
               <img src="/new/home-light.png" width="720" height="1558" alt="SikaLens home — light mode with MoMo wallets" loading="lazy" />
             </div>
-            <figcaption>Home · light</figcaption>
+            <figcaption>Home · light mode</figcaption>
           </figure>
+          <figure class="shots-hero-phone shots-phone-offset">
+            <div class="shots-phone-bezel">
+              <img src="/store/screenshots/05-insights.png" width="720" height="1558" alt="SikaLens monthly insights" loading="lazy" />
+            </div>
+            <figcaption>Monthly insights</figcaption>
+          </figure>
+          <figure class="shots-hero-phone shots-phone-back">
+            <div class="shots-phone-bezel">
+              <img src="/store/screenshots/03-activity.png" width="720" height="1558" alt="SikaLens activity ledger" loading="lazy" />
+            </div>
+            <figcaption>Activity ledger</figcaption>
+          </figure>
+        </div>
+        <p class="shot-hint">More screens below ↓</p>
+        <div class="shot-rail" role="list" tabindex="0" aria-label="SikaLens screenshots">
           <figure class="shot-card" role="listitem">
             <div class="shot-frame">
               <img src="/new/home-dark.png" width="720" height="1558" alt="SikaLens home — dark mode with MoMo wallets" loading="lazy" />
@@ -486,27 +531,9 @@
           </figure>
           <figure class="shot-card" role="listitem">
             <div class="shot-frame">
-              <img src="/store/screenshots/02-home.png" width="720" height="1558" alt="SikaLens — see where your MoMo goes" loading="lazy" />
-            </div>
-            <figcaption>Home</figcaption>
-          </figure>
-          <figure class="shot-card" role="listitem">
-            <div class="shot-frame">
-              <img src="/store/screenshots/03-activity.png" width="720" height="1558" alt="SikaLens activity ledger" loading="lazy" />
-            </div>
-            <figcaption>Activity</figcaption>
-          </figure>
-          <figure class="shot-card" role="listitem">
-            <div class="shot-frame">
               <img src="/store/screenshots/04-budgets.png" width="720" height="1558" alt="SikaLens budgets for Ghana spending" loading="lazy" />
             </div>
             <figcaption>Budgets</figcaption>
-          </figure>
-          <figure class="shot-card" role="listitem">
-            <div class="shot-frame">
-              <img src="/store/screenshots/05-insights.png" width="720" height="1558" alt="SikaLens monthly insights" loading="lazy" />
-            </div>
-            <figcaption>Insights</figcaption>
           </figure>
           <figure class="shot-card" role="listitem">
             <div class="shot-frame">

@@ -550,6 +550,45 @@ main.soft-band {
   flex-shrink: 0;
 }
 
+.hero-float-icon-momo {
+  background: linear-gradient(135deg, #ffcc00 0%, #f5a623 100%);
+  color: #1a1a1a;
+}
+
+.hero-float-icon-wallet {
+  background: linear-gradient(135deg, #0f6b73 0%, #0a4a4f 100%);
+  color: #fff;
+}
+
+.hero-float-icon-budget {
+  background: linear-gradient(135deg, #c4891e 0%, #a67216 100%);
+  color: #fff;
+}
+
+.hero-float-icon-insight {
+  background: linear-gradient(135deg, #7ed4dc 0%, #4fc3cf 100%);
+  color: #042f33;
+}
+
+.hero-float-chip-amount {
+  background: linear-gradient(135deg, #1c8a56 0%, #157a4a 100%);
+  color: #fff;
+  padding: 12px 18px;
+}
+
+.hero-float-chip-amount strong {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.hero-chip-label {
+  display: block;
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 2px;
+  font-weight: 500;
+}
+
 .hero-float-tl {
   top: 12%;
   left: 4%;
@@ -841,7 +880,9 @@ main.soft-band {
 #faq,
 #what,
 #kobby,
-#watch {
+#watch,
+.watch-band,
+.shots-showcase {
   scroll-margin-top: 96px;
 }
 
@@ -1043,6 +1084,49 @@ main.soft-band {
   text-decoration: none;
 }
 
+/* Trust strip — IC Wealth style stats bar */
+.trust-strip {
+  width: 100%;
+  padding: 28px 24px;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.trust-strip-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+
+.trust-stat {
+  display: grid;
+  gap: 4px;
+}
+
+.trust-stat strong {
+  font-family: var(--display);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--primary);
+}
+
+.trust-stat span {
+  font-size: 0.88rem;
+  color: var(--soft);
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .trust-strip-inner {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 16px;
+  }
+}
+
 /* —— Soft band + solutions (IC Wealth calculator area) —— */
 .soft-band {
   width: 100%;
@@ -1230,6 +1314,112 @@ main.soft-band {
 .sol-chip-alt {
   background: rgba(196, 137, 30, 0.14);
   color: #8a5e10;
+}
+
+.sol-mini-trend {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.75rem;
+  color: #1c8a56;
+  font-weight: 500;
+}
+
+/* Wallet rows in solution card */
+.sol-visual-wallets {
+  display: grid;
+  gap: 10px;
+  padding: 8px;
+}
+
+.sol-wallet-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 6px 16px rgba(12, 21, 36, 0.06);
+}
+
+.sol-wallet-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.sol-wallet-momo {
+  background: linear-gradient(135deg, #ffcc00 0%, #f5a623 100%);
+}
+
+.sol-wallet-bank {
+  background: linear-gradient(135deg, #0f6b73 0%, #0a4a4f 100%);
+}
+
+.sol-wallet-info {
+  display: grid;
+  gap: 2px;
+}
+
+.sol-wallet-info span {
+  font-size: 0.78rem;
+  color: var(--soft);
+  font-weight: 500;
+}
+
+.sol-wallet-info strong {
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+/* Insights chart in solution card */
+.sol-visual-insights {
+  padding: 12px;
+}
+
+.sol-insights-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 12px;
+  height: 110px;
+  padding: 12px 8px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 6px 16px rgba(12, 21, 36, 0.06);
+}
+
+.sol-bar {
+  flex: 1;
+  max-width: 36px;
+  height: var(--h);
+  border-radius: 8px 8px 4px 4px;
+  background: linear-gradient(180deg, #0f6b73 0%, #0a5a60 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 6px;
+}
+
+.sol-bar span {
+  font-size: 0.65rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.sol-bar-alt {
+  background: linear-gradient(180deg, #c4891e 0%, #a67216 100%);
+}
+
+.sol-insights-label {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--soft);
+  font-weight: 500;
 }
 
 .planner {
@@ -1994,34 +2184,61 @@ main.soft-band {
   background: var(--primary-deep);
 }
 
-/* Demo videos */
-.watch {
-  padding: 8px 22px 48px;
+/* Demo video band — IC Wealth style side-by-side */
+.watch-band {
+  width: 100%;
+  margin: 0;
+  padding: 72px 24px;
+  background: linear-gradient(135deg, #042f33 0%, #0a4a4f 100%);
+  color: #fff;
+}
+
+.watch-band-inner {
   max-width: var(--max);
   margin: 0 auto;
-}
-
-.watch-card {
-  margin: 0;
   display: grid;
-  gap: 12px;
-  justify-items: center;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 48px;
+  align-items: center;
 }
 
-.watch-card-solo {
-  margin-top: 28px;
-  width: 100%;
+.watch-copy {
+  padding-right: 16px;
+}
+
+.watch-copy .section-kicker {
+  color: #7ed4dc;
+}
+
+.watch-copy .section-title {
+  color: #fff;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+}
+
+.watch-copy .section-lead {
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 28rem;
+}
+
+.watch-copy .btn-primary {
+  margin-top: 8px;
+}
+
+.watch-video {
+  margin: 0;
 }
 
 .watch-frame-yt {
   position: relative;
-  width: min(100%, 720px);
+  width: 100%;
   aspect-ratio: 16 / 9;
-  border-radius: 20px;
+  border-radius: 24px;
   overflow: hidden;
   background: #0c1c1a;
-  border: 1px solid rgba(14, 106, 98, 0.18);
-  box-shadow: 0 24px 48px rgba(18, 32, 40, 0.14);
+  border: 1px solid rgba(126, 212, 220, 0.25);
+  box-shadow:
+    0 32px 64px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
 }
 
 .watch-yt {
@@ -2033,13 +2250,107 @@ main.soft-band {
   display: block;
 }
 
-.watch-card figcaption {
-  margin: 0;
+.watch-video figcaption {
+  margin: 14px 0 0;
   font-size: 0.92rem;
   font-weight: 600;
-  color: var(--soft);
+  color: rgba(255, 255, 255, 0.65);
   letter-spacing: -0.01em;
   text-align: center;
+}
+
+/* Screenshots showcase — IC Wealth style stacked phones */
+.shots-showcase {
+  padding: 56px 24px 48px;
+  max-width: var(--max);
+  margin: 0 auto;
+}
+
+.shots-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.shots-header .section-lead {
+  margin-inline: auto;
+}
+
+.shots-stage {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 0;
+  min-height: 420px;
+  margin-bottom: 32px;
+  perspective: 1200px;
+}
+
+.shots-hero-phone {
+  margin: 0;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shots-hero-phone:hover {
+  transform: translateY(-8px) scale(1.02);
+  z-index: 5;
+}
+
+.shots-phone-bezel {
+  width: 200px;
+  padding: 8px;
+  border-radius: 28px;
+  background: #101820;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 24px 48px rgba(18, 32, 40, 0.18),
+    0 8px 16px rgba(18, 32, 40, 0.1);
+}
+
+.shots-phone-bezel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  background: var(--surface);
+}
+
+.shots-hero-phone figcaption {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--soft);
+}
+
+.shots-phone-offset {
+  margin-left: -32px;
+  margin-bottom: 24px;
+  z-index: 3;
+}
+
+.shots-phone-offset .shots-phone-bezel {
+  width: 220px;
+  box-shadow:
+    0 32px 64px rgba(18, 32, 40, 0.22),
+    0 12px 24px rgba(18, 32, 40, 0.12);
+}
+
+.shots-phone-back {
+  margin-left: -32px;
+  z-index: 1;
+  opacity: 0.85;
+}
+
+.shots-phone-back .shots-phone-bezel {
+  width: 180px;
+}
+
+.shots-showcase .shot-hint {
+  text-align: center;
+  margin: 0 0 16px;
 }
 
 .site-footer {
@@ -2576,6 +2887,50 @@ main.soft-band {
   .planner-copy,
   .planner-panel {
     padding: 28px 22px;
+  }
+
+  .watch-band {
+    padding: 48px 20px;
+  }
+
+  .watch-band-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .watch-copy {
+    padding-right: 0;
+  }
+
+  .watch-copy .section-lead {
+    margin-inline: auto;
+  }
+
+  .shots-stage {
+    min-height: 320px;
+    gap: 0;
+  }
+
+  .shots-phone-bezel {
+    width: 140px;
+  }
+
+  .shots-phone-offset .shots-phone-bezel {
+    width: 160px;
+  }
+
+  .shots-phone-back .shots-phone-bezel {
+    width: 120px;
+  }
+
+  .shots-phone-offset {
+    margin-left: -20px;
+    margin-bottom: 16px;
+  }
+
+  .shots-phone-back {
+    margin-left: -20px;
   }
 
   .companion-shell {

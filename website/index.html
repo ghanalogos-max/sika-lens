@@ -13,14 +13,14 @@
       gtag('js', new Date());
       gtag('config', 'G-LEB3BRP3JN');
     </script>
-    <title>SikaLens — MoMo &amp; bank expense tracker for Ghana</title>
+    <title>SikaLens — Offline MoMo &amp; Bank Expense Tracker for Ghana (GH₵)</title>
     <meta
       name="description"
-      content="SikaLens is an offline MoMo and bank money tracker for Ghana. Paste MTN, Telecel or AirtelTigo SMS, track wallets in GH₵, PIN lock, and encrypted backups. By Celestial Web Solutions."
+      content="SikaLens is an offline MoMo and bank expense tracker for Ghana. Paste MTN, Telecel, AirtelTigo or bank alert SMS, upload receipts, track GH₵ wallets, set budgets, and back up securely to Google Drive."
     />
     <meta
       name="keywords"
-      content="SikaLens, MoMo tracker, Ghana expense tracker, MTN MoMo, Telecel Cash, AirtelTigo Money, mobile money budget, GH₵, offline finance app"
+      content="SikaLens, MoMo tracker, Ghana expense tracker, MTN MoMo, Telecel Cash, AirtelTigo Money, GCB Bank, Fidelity Bank, mobile money budget, GH₵, bank SMS tracker, receipt tracker, offline finance app Ghana"
     />
     <meta name="author" content="Celestial Web Solutions" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -34,10 +34,10 @@
     <meta property="og:site_name" content="SikaLens" />
     <meta property="og:locale" content="en_GH" />
     <meta property="og:url" content="https://www.sikalens.app/" />
-    <meta property="og:title" content="SikaLens — see where your MoMo goes" />
+    <meta property="og:title" content="SikaLens — Offline MoMo &amp; Bank Tracker for Ghana" />
     <meta
       property="og:description"
-      content="Offline MoMo and bank ledger for Ghana. Track wallets on your phone — nothing uploaded to our servers."
+      content="Track MTN MoMo, Telecel Cash, AirtelTigo, GCB, Fidelity &amp; cash offline on your phone. Paste SMS, upload receipts, set budgets, and encrypt backups."
     />
     <meta property="og:image" content="https://www.sikalens.app/og-image.png" />
     <meta property="og:image:width" content="1024" />
@@ -45,10 +45,10 @@
     <meta property="og:image:alt" content="SikaLens app icon — Ghana cedi lens" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="SikaLens — MoMo &amp; bank tracker for Ghana" />
+    <meta name="twitter:title" content="SikaLens — Offline MoMo &amp; Bank Tracker for Ghana" />
     <meta
       name="twitter:description"
-      content="Offline ledger for MTN, Telecel, AirtelTigo and bank wallets. Download on Google Play and the App Store."
+      content="Offline GH₵ ledger for MTN MoMo, Telecel, AirtelTigo, bank SMS &amp; receipts. Download on the App Store and Google Play."
     />
     <meta name="twitter:image" content="https://www.sikalens.app/og-image.png" />
 
@@ -88,11 +88,18 @@
             "@type": "SoftwareApplication",
             "@id": "https://www.sikalens.app/#app",
             "name": "SikaLens",
+            "softwareVersion": "1.1.2",
             "applicationCategory": "FinanceApplication",
             "operatingSystem": "Android, iOS",
-            "description": "Track MoMo and bank money offline on your phone. Built for Ghana.",
+            "inLanguage": "en-GH",
+            "description": "Track MoMo, bank accounts, and cash offline on your phone. Built for Ghana.",
             "url": "https://www.sikalens.app/",
             "image": "https://www.sikalens.app/og-image.png",
+            "screenshot": [
+              "https://www.sikalens.app/new/home-light.png",
+              "https://www.sikalens.app/store/screenshots/05-insights.png",
+              "https://www.sikalens.app/store/screenshots/03-activity.png"
+            ],
             "author": { "@id": "https://www.sikalens.app/#org" },
             "publisher": { "@id": "https://www.sikalens.app/#org" },
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -113,6 +120,16 @@
             ]
           },
           {
+            "@type": "VideoObject",
+            "@id": "https://www.sikalens.app/#demo-video",
+            "name": "How to use SikaLens — Offline MoMo & Bank Tracker for Ghana",
+            "description": "A short how-to walkthrough with voiceover showing SikaLens wallets, MoMo SMS tracking, budgets, and private offline ledger on your phone.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/QGtRMk0v-Kw/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/QGtRMk0v-Kw",
+            "contentUrl": "https://www.youtube.com/watch?v=QGtRMk0v-Kw",
+            "publisher": { "@id": "https://www.sikalens.app/#org" }
+          },
+          {
             "@type": "FAQPage",
             "@id": "https://www.sikalens.app/#faq",
             "mainEntity": [
@@ -126,10 +143,10 @@
               },
               {
                 "@type": "Question",
-                "name": "Which MoMo networks does SikaLens support?",
+                "name": "Which MoMo networks and banks does it support?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Paste SMS from MTN MoMo, Telecel Cash, and AirtelTigo Money. You can also track bank and cash wallets with opening balances you set."
+                  "text": "Paste SMS from MTN MoMo, Telecel Cash, AirtelTigo Money, and bank alert SMS you already received — or capture and upload receipts. You can also track custom bank and cash wallets with opening balances you set."
                 }
               },
               {
@@ -236,60 +253,93 @@
         </div>
       </div>
 
-      <div class="hero-stage reveal delay-1" aria-hidden="true">
-        <span class="hero-orbit hero-orbit-1"></span>
-        <span class="hero-orbit hero-orbit-2"></span>
-        <span class="hero-orbit hero-orbit-3"></span>
-        <span class="hero-spark hero-spark-1"></span>
-        <span class="hero-spark hero-spark-2"></span>
-        <span class="hero-spark hero-spark-3"></span>
-        <span class="hero-spark hero-spark-4"></span>
-        <span class="hero-blob hero-blob-1"></span>
-        <span class="hero-blob hero-blob-2"></span>
+      <div class="hero-stage reveal delay-1">
+        <span class="hero-orbit hero-orbit-1" aria-hidden="true"></span>
+        <span class="hero-orbit hero-orbit-2" aria-hidden="true"></span>
+        <span class="hero-orbit hero-orbit-3" aria-hidden="true"></span>
+        <span class="hero-spark hero-spark-1" aria-hidden="true"></span>
+        <span class="hero-spark hero-spark-2" aria-hidden="true"></span>
+        <span class="hero-spark hero-spark-3" aria-hidden="true"></span>
+        <span class="hero-spark hero-spark-4" aria-hidden="true"></span>
+        <span class="hero-blob hero-blob-1" aria-hidden="true"></span>
+        <span class="hero-blob hero-blob-2" aria-hidden="true"></span>
 
         <article class="hero-float hero-float-tl">
-          <span class="hero-float-icon hero-float-icon-momo" aria-hidden="true">₵</span>
-          <div>
-            <strong>MoMo &amp; bank</strong>
-            <small>Paste SMS to track</small>
+          <span class="hero-float-icon hero-float-icon-momo">
+            <img src="/brands/mtn.jpg" width="40" height="40" alt="MTN MoMo" />
+          </span>
+          <div class="hero-float-body">
+            <strong>MoMo &amp; Bank SMS</strong>
+            <small>MTN · GCB · Fidelity</small>
+            <span class="hero-float-meta">Instant offline parse</span>
+          </div>
+          <span class="hero-coin hero-coin-logo hero-coin-tr">
+            <img src="/brands/gcb.png" width="28" height="28" alt="" />
+          </span>
+          <span class="hero-coin hero-coin-logo hero-coin-bl">
+            <img src="/brands/fidelity.jpg" width="28" height="28" alt="" />
+          </span>
+        </article>
+
+        <article class="hero-float hero-float-bl hero-float-compact">
+          <span class="hero-float-icon hero-float-icon-drive">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </span>
+          <strong>Encrypted<br />Backup</strong>
+          <small>Local &amp; Drive</small>
+        </article>
+
+        <article class="hero-float hero-float-tr hero-float-metric">
+          <div class="hero-float-metric-top">
+            <span class="hero-float-kicker">Saved this month</span>
+            <strong>Monthly Budget</strong>
+            <span class="hero-float-up">+GH₵ 857 · 18.5%</span>
+          </div>
+          <div class="hero-mini-bars">
+            <i style="--bh: 48%"></i>
+            <i style="--bh: 72%"></i>
+            <i style="--bh: 100%" class="is-hi"></i>
           </div>
         </article>
-        <article class="hero-float hero-float-tr">
-          <span class="hero-float-icon hero-float-icon-wallet" aria-hidden="true">◫</span>
-          <div>
-            <strong>Multi-wallet</strong>
-            <small>All accounts synced</small>
-          </div>
-        </article>
-        <article class="hero-float hero-float-bl">
-          <span class="hero-float-icon hero-float-icon-budget" aria-hidden="true">◎</span>
-          <div>
-            <strong>Budgets</strong>
-            <small>Category limits</small>
-          </div>
-        </article>
+
         <article class="hero-float hero-float-br">
-          <span class="hero-float-icon hero-float-icon-insight" aria-hidden="true">◉</span>
-          <div>
-            <strong>Insights</strong>
-            <small>Monthly breakdown</small>
-          </div>
-        </article>
-        <article class="hero-float hero-float-chip hero-float-chip-amount">
-          <div>
-            <span class="hero-chip-label">Just received</span>
-            <strong>+GH₵ 857</strong>
+          <span class="hero-float-icon hero-float-icon-wallet">
+            <img src="/brands/gcb.png" width="40" height="40" alt="GCB Bank" />
+          </span>
+          <div class="hero-float-body">
+            <strong>Multi-Wallet Sync</strong>
+            <small>MoMo, bank &amp; cash</small>
+            <div class="hero-float-logos">
+              <img src="/brands/mtn.jpg" width="20" height="20" alt="MTN MoMo" />
+              <img src="/brands/gcb.png" width="20" height="20" alt="GCB Bank" />
+              <img src="/brands/fidelity.jpg" width="20" height="20" alt="Fidelity Bank" />
+            </div>
           </div>
         </article>
 
         <div class="hero-phone-wrap">
-          <img
-            class="hero-phone"
-            src="/new/home-light.png"
-            width="720"
-            height="1558"
-            alt="SikaLens home screen on iPhone"
-          />
+          <div class="ic-phone">
+            <span class="ic-phone-btn ic-phone-btn-1"></span>
+            <span class="ic-phone-btn ic-phone-btn-2"></span>
+            <span class="ic-phone-btn ic-phone-btn-3"></span>
+            <div class="ic-phone-bezel">
+              <div class="ic-phone-screen">
+                <span class="ic-island-overlay" aria-hidden="true"></span>
+                <img
+                  class="ic-phone-img"
+                  src="/new/home-light.png"
+                  width="720"
+                  height="1558"
+                  fetchpriority="high"
+                  decoding="async"
+                  alt="SikaLens home screen on iPhone showing GH₵ balance, wallets, and quick services"
+                />
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -340,18 +390,34 @@
               <p>Keep MoMo, bank, and cash books in sync — balances update with every entry.</p>
               <div class="sol-visual sol-visual-wallets" aria-hidden="true">
                 <div class="sol-wallet-row">
-                  <span class="sol-wallet-icon sol-wallet-momo"></span>
+                  <span class="sol-wallet-logo">
+                    <img src="/brands/mtn.jpg" width="38" height="38" alt="MTN MoMo" loading="lazy" />
+                  </span>
                   <div class="sol-wallet-info">
                     <span>MTN MoMo</span>
-                    <strong>GH₵ 1,235</strong>
+                    <small>Mobile wallet</small>
                   </div>
+                  <strong class="sol-wallet-bal">GH₵ 1,235</strong>
                 </div>
                 <div class="sol-wallet-row">
-                  <span class="sol-wallet-icon sol-wallet-bank"></span>
+                  <span class="sol-wallet-logo">
+                    <img src="/brands/gcb.png" width="38" height="38" alt="GCB Bank" loading="lazy" />
+                  </span>
                   <div class="sol-wallet-info">
                     <span>GCB Bank</span>
-                    <strong>GH₵ 4,520</strong>
+                    <small>Bank account</small>
                   </div>
+                  <strong class="sol-wallet-bal">GH₵ 4,520</strong>
+                </div>
+                <div class="sol-wallet-row">
+                  <span class="sol-wallet-logo">
+                    <img src="/brands/fidelity.jpg" width="38" height="38" alt="Fidelity Bank" loading="lazy" />
+                  </span>
+                  <div class="sol-wallet-info">
+                    <span>Fidelity Bank</span>
+                    <small>Savings wallet</small>
+                  </div>
+                  <strong class="sol-wallet-bal">GH₵ 2,890</strong>
                 </div>
               </div>
             </article>
@@ -359,13 +425,27 @@
               <h3>Budgets &amp; insights</h3>
               <p>Set limits, page by month, and see where your GH₵ went — all on device.</p>
               <div class="sol-visual sol-visual-insights" aria-hidden="true">
-                <div class="sol-insights-chart">
-                  <div class="sol-bar" style="--h: 65%"><span>Food</span></div>
-                  <div class="sol-bar sol-bar-alt" style="--h: 45%"><span>Trans</span></div>
-                  <div class="sol-bar" style="--h: 80%"><span>Bills</span></div>
-                  <div class="sol-bar sol-bar-alt" style="--h: 30%"><span>Other</span></div>
+                <div class="sol-insights-card">
+                  <div class="sol-insights-chart">
+                    <div class="sol-bar-col">
+                      <div class="sol-bar-track"><i class="sol-bar" style="--h: 66%"></i></div>
+                      <span>Food</span>
+                    </div>
+                    <div class="sol-bar-col">
+                      <div class="sol-bar-track"><i class="sol-bar sol-bar-alt" style="--h: 48%"></i></div>
+                      <span>Trans</span>
+                    </div>
+                    <div class="sol-bar-col">
+                      <div class="sol-bar-track"><i class="sol-bar" style="--h: 88%"></i></div>
+                      <span>Bills</span>
+                    </div>
+                    <div class="sol-bar-col">
+                      <div class="sol-bar-track"><i class="sol-bar sol-bar-alt" style="--h: 34%"></i></div>
+                      <span>Other</span>
+                    </div>
+                  </div>
+                  <p class="sol-insights-label">December spending · on device</p>
                 </div>
-                <p class="sol-insights-label">December spending</p>
               </div>
             </article>
           </div>
@@ -550,7 +630,8 @@
         </div>
       </section>
 
-      <section id="features" class="features reveal" aria-label="Features">
+      <section id="features" class="features reveal" aria-labelledby="features-heading">
+        <h2 id="features-heading" class="sr-only">Core SikaLens features</h2>
         <article class="feature">
           <div class="feature-copy">
             <h3>Paste MoMo &amp; bank SMS</h3>

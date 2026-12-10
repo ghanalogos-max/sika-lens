@@ -86,12 +86,13 @@ a:hover {
 }
 
 .top {
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 40;
-  padding: 18px 20px 0;
+  padding: 16px 20px 0;
+  transition: padding-top 0.2s ease;
 }
 
 .top-inner {
@@ -102,21 +103,20 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 999px;
-  background: rgba(10, 22, 40, 0.45);
+  background: rgba(6, 36, 40, 0.56);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .top.is-scrolled {
-  position: sticky;
   padding-top: 10px;
-  background: transparent;
 }
 
 .top.is-scrolled .top-inner {
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 255, 255, 0.96);
   border-color: var(--line);
   box-shadow: 0 10px 28px rgba(18, 32, 40, 0.08);
   backdrop-filter: blur(14px);
@@ -300,11 +300,13 @@ main.soft-band {
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  min-height: min(94vh, 920px);
+  min-height: min(96vh, 920px);
   margin: 0;
-  padding: 118px 24px 0;
+  padding: 128px 24px 0;
   color: var(--hero-ink);
-  background: #042f33;
+  background:
+    radial-gradient(ellipse 90% 70% at 50% 82%, rgba(20, 134, 143, 0.55) 0%, transparent 60%),
+    linear-gradient(180deg, #03262b 0%, #063d44 58%, #0a5861 100%);
   border: 0;
   border-radius: 0;
   overflow: hidden;
@@ -316,8 +318,8 @@ main.soft-band {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 70% 55% at 50% 78%, rgba(180, 230, 235, 0.28) 0%, transparent 62%),
-    radial-gradient(ellipse 55% 45% at 50% 72%, rgba(15, 107, 115, 0.55) 0%, transparent 70%);
+    radial-gradient(ellipse 65% 48% at 50% 76%, rgba(154, 232, 239, 0.22) 0%, transparent 62%),
+    radial-gradient(ellipse 45% 38% at 50% 68%, rgba(15, 107, 115, 0.45) 0%, transparent 70%);
   pointer-events: none;
   z-index: 0;
 }
@@ -368,9 +370,9 @@ main.soft-band {
 .hero-stage {
   position: relative;
   z-index: 2;
-  width: min(100%, 920px);
-  height: min(58vh, 560px);
-  margin-top: 20px;
+  width: min(100%, 1020px);
+  height: clamp(460px, 58vh, 560px);
+  margin-top: 26px;
   display: grid;
   place-items: end center;
 }
@@ -378,8 +380,8 @@ main.soft-band {
 .hero-orbit {
   position: absolute;
   left: 50%;
-  top: 58%;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  top: 62%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 50%;
   transform: translate(-50%, -50%);
   pointer-events: none;
@@ -392,17 +394,17 @@ main.soft-band {
 }
 
 .hero-orbit-2 {
-  width: min(118%, 680px);
+  width: min(118%, 700px);
   aspect-ratio: 1;
-  opacity: 0.75;
+  opacity: 0.72;
   animation: orbit-pulse 7.5s ease-in-out infinite;
   animation-delay: 0.8s;
 }
 
 .hero-orbit-3 {
-  width: min(145%, 840px);
+  width: min(145%, 880px);
   aspect-ratio: 1;
-  opacity: 0.45;
+  opacity: 0.42;
   animation: orbit-pulse 9s ease-in-out infinite;
   animation-delay: 1.6s;
 }
@@ -410,49 +412,242 @@ main.soft-band {
 .hero-phone-wrap {
   position: relative;
   z-index: 2;
-  width: min(42%, 280px);
-  margin-bottom: 0;
-  animation: phone-bob 4.8s ease-in-out infinite;
+  width: min(86%, 312px);
+  margin-bottom: -14px;
+  animation: phone-bob 5.2s ease-in-out infinite;
   will-change: transform;
 }
 
-.hero-phone {
+/* —— IC Wealth–style 3D Titanium iPhone Mockup —— */
+.ic-phone {
+  position: relative;
+  border-radius: 44px 44px 0 0;
+  padding: 5px 5px 0 9px;
+  background: linear-gradient(
+    90deg,
+    #8fa5aa 0%,
+    #e6f0f2 16%,
+    #c0d1d4 34%,
+    #3d4f54 68%,
+    #253236 100%
+  );
+  box-shadow:
+    -18px 28px 65px rgba(2, 18, 22, 0.55),
+    12px 18px 50px rgba(2, 18, 22, 0.35),
+    inset 1px 1px 0 rgba(255, 255, 255, 0.65);
+  transform: perspective(1200px) rotateY(4deg) rotateX(1deg);
+  text-align: left;
+}
+
+.ic-phone-btn {
+  position: absolute;
+  left: -3px;
+  width: 3px;
+  border-radius: 3px 0 0 3px;
+  background: linear-gradient(180deg, #d7e4e7, #7d9398);
+}
+
+.ic-phone-btn-1 {
+  top: 76px;
+  height: 22px;
+}
+
+.ic-phone-btn-2 {
+  top: 112px;
+  height: 40px;
+}
+
+.ic-phone-btn-3 {
+  top: 162px;
+  height: 40px;
+}
+
+.ic-phone-bezel {
+  border-radius: 39px 39px 0 0;
+  padding: 9px 9px 0;
+  background: #0d1417;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.ic-phone-screen {
+  position: relative;
+  border-radius: 31px 31px 0 0;
+  overflow: hidden;
+  background: #f4f7f8;
+  max-height: 468px;
+}
+
+.ic-island-overlay {
+  position: absolute;
+  top: 7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 76px;
+  height: 20px;
+  border-radius: 999px;
+  background: #0b1013;
+  z-index: 2;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.ic-phone-img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 32px 32px 0 0;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-bottom: 0;
-  box-shadow:
-    0 24px 60px rgba(0, 0, 0, 0.35),
-    0 0 0 10px rgba(255, 255, 255, 0.06);
-  background: #0c1c1a;
 }
 
+/* —— IC Wealth–style Hero Floating Cards (4 balanced cards, zero overlap) —— */
 .hero-float {
   position: absolute;
   z-index: 3;
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 12px 16px;
-  border-radius: 16px;
-  background: #fff;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.98);
   color: var(--ink);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18);
+  box-shadow:
+    0 18px 42px rgba(3, 20, 24, 0.24),
+    0 2px 6px rgba(3, 20, 24, 0.08);
   text-align: left;
-  min-width: 168px;
-  animation: floaty 3.6s ease-in-out infinite;
+  animation: floaty 4.2s ease-in-out infinite;
   will-change: transform;
 }
 
-.hero-float-chip {
-  top: 42%;
-  right: 8%;
-  min-width: 0;
-  padding: 10px 14px;
-  animation-delay: 0.7s;
-  animation-duration: 3.2s;
+.hero-float-body {
+  display: grid;
+  gap: 2px;
+}
+
+.hero-float-meta {
+  display: inline-block;
+  margin-top: 5px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.hero-coin {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #fff;
+  background: #fff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.24);
+}
+
+.hero-coin-tr {
+  top: -13px;
+  right: -12px;
+}
+
+.hero-coin-bl {
+  bottom: -13px;
+  left: 38px;
+}
+
+.hero-coin-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-float-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.hero-float-logos {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.hero-float-logos img {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #e6edf0;
+  box-shadow: 0 2px 6px rgba(12, 21, 36, 0.1);
+}
+
+.hero-float-compact {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 14px 16px;
+  min-width: 118px;
+}
+
+.hero-float-metric {
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 14px;
+  padding: 14px 16px;
+}
+
+.hero-float-metric-top {
+  display: grid;
+  gap: 2px;
+}
+
+.hero-float-kicker {
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--soft);
+}
+
+.hero-float-up {
+  margin-top: 3px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #15803d;
+}
+
+.hero-mini-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 36px;
+}
+
+.hero-mini-bars i {
+  display: block;
+  width: 7px;
+  height: var(--bh);
+  border-radius: 4px;
+  background: #cbe6e9;
+}
+
+.hero-mini-bars i.is-hi {
+  background: linear-gradient(180deg, #0f6b73 0%, #16a34a 100%);
+}
+
+.hero-float-pills {
+  display: flex;
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.hero-float-pills span {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #eef5f6;
+  color: #0b555c;
+  font-size: 0.68rem;
+  font-weight: 700;
 }
 
 .hero-spark {
@@ -560,58 +755,34 @@ main.soft-band {
   color: #fff;
 }
 
-.hero-float-icon-budget {
-  background: linear-gradient(135deg, #c4891e 0%, #a67216 100%);
-  color: #fff;
-}
-
-.hero-float-icon-insight {
-  background: linear-gradient(135deg, #7ed4dc 0%, #4fc3cf 100%);
-  color: #042f33;
-}
-
-.hero-float-chip-amount {
-  background: linear-gradient(135deg, #1c8a56 0%, #157a4a 100%);
-  color: #fff;
-  padding: 12px 18px;
-}
-
-.hero-float-chip-amount strong {
-  color: #fff;
-  font-size: 1.1rem;
-}
-
-.hero-chip-label {
-  display: block;
-  font-size: 0.72rem;
-  color: rgba(255, 255, 255, 0.78);
-  margin-bottom: 2px;
-  font-weight: 500;
+.hero-float-icon-drive {
+  background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+  color: #0369a1;
 }
 
 .hero-float-tl {
-  top: 12%;
-  left: 4%;
+  top: 22%;
+  left: 3%;
   animation-delay: 0s;
 }
 
 .hero-float-tr {
-  top: 18%;
-  right: 3%;
-  animation-delay: 0.45s;
+  top: 16%;
+  right: 4%;
+  animation-delay: 0.55s;
   animation-name: floaty-alt;
 }
 
 .hero-float-bl {
-  bottom: 22%;
-  left: 2%;
-  animation-delay: 0.9s;
+  bottom: 10%;
+  left: 8%;
+  animation-delay: 1s;
 }
 
 .hero-float-br {
-  bottom: 28%;
+  bottom: 12%;
   right: 2%;
-  animation-delay: 1.3s;
+  animation-delay: 1.4s;
   animation-name: floaty-alt;
 }
 
@@ -1216,12 +1387,12 @@ main.soft-band {
 
 .sol-visual-stack {
   width: 100%;
-  min-height: 168px;
+  min-height: 184px;
 }
 
 .sol-mini {
-  width: min(100%, 200px);
-  padding: 16px 16px 14px;
+  width: min(100%, 212px);
+  padding: 14px 16px;
   border-radius: 18px;
   background: #fff;
   box-shadow: 0 12px 28px rgba(12, 21, 36, 0.08);
@@ -1234,20 +1405,21 @@ main.soft-band {
 }
 
 .sol-visual-stack .sol-mini-back {
-  top: 8px;
-  width: min(88%, 190px);
-  transform: translateX(calc(-50% - 10px));
-  opacity: 0.72;
+  top: 2px;
+  width: min(90%, 205px);
+  transform: translateX(calc(-50% - 14px));
+  opacity: 0.9;
+  border: 1px solid rgba(15, 107, 115, 0.08);
   box-shadow: 0 8px 18px rgba(12, 21, 36, 0.05);
 }
 
 .sol-visual-stack .sol-mini-front {
-  top: 48px;
+  top: 66px;
   z-index: 1;
-  width: min(92%, 210px);
+  width: min(92%, 216px);
   transform: translateX(calc(-50% + 14px));
-  padding-top: 16px;
-  padding-bottom: 16px;
+  padding: 16px;
+  border: 1px solid rgba(15, 107, 115, 0.08);
 }
 
 .sol-mini-label {
@@ -1328,96 +1500,146 @@ main.soft-band {
 .sol-visual-wallets {
   display: grid;
   gap: 10px;
-  padding: 8px;
+  width: 100%;
+  padding: 4px 0;
+}
+
+.sol-wallet-logo {
+  display: block;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 3px 8px rgba(12, 21, 36, 0.1);
+}
+
+.sol-wallet-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .sol-wallet-row {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 14px 16px;
-  border-radius: 14px;
+  gap: 11px;
+  padding: 10px 13px;
+  border-radius: 15px;
   background: #fff;
-  box-shadow: 0 6px 16px rgba(12, 21, 36, 0.06);
+  border: 1px solid rgba(12, 21, 36, 0.05);
+  box-shadow: 0 8px 20px rgba(12, 21, 36, 0.06);
 }
 
 .sol-wallet-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
   flex-shrink: 0;
 }
 
 .sol-wallet-momo {
-  background: linear-gradient(135deg, #ffcc00 0%, #f5a623 100%);
+  background: linear-gradient(135deg, #ffd43b 0%, #f59f00 100%);
+  color: #3b2600;
 }
 
 .sol-wallet-bank {
-  background: linear-gradient(135deg, #0f6b73 0%, #0a4a4f 100%);
+  background: linear-gradient(135deg, #0f6b73 0%, #09494f 100%);
+  color: #fff;
 }
 
 .sol-wallet-info {
   display: grid;
-  gap: 2px;
+  gap: 1px;
 }
 
 .sol-wallet-info span {
-  font-size: 0.78rem;
+  font-size: 0.88rem;
+  color: var(--ink);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sol-wallet-info small {
+  font-size: 0.72rem;
   color: var(--soft);
   font-weight: 500;
 }
 
-.sol-wallet-info strong {
-  font-size: 1.15rem;
+.sol-wallet-bal {
+  margin-left: auto;
+  font-size: 0.98rem;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--ink);
+  white-space: nowrap;
 }
 
 /* Insights chart in solution card */
 .sol-visual-insights {
-  padding: 12px;
+  width: 100%;
+  padding: 4px 0;
+}
+
+.sol-insights-card {
+  padding: 16px 16px 12px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid rgba(12, 21, 36, 0.05);
+  box-shadow: 0 10px 24px rgba(12, 21, 36, 0.06);
 }
 
 .sol-insights-chart {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  align-items: end;
+}
+
+.sol-bar-col {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.sol-bar-track {
+  width: 100%;
+  max-width: 32px;
+  height: 86px;
+  border-radius: 10px;
+  background: #f1f5f7;
   display: flex;
   align-items: flex-end;
-  justify-content: center;
-  gap: 12px;
-  height: 110px;
-  padding: 12px 8px;
-  border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 6px 16px rgba(12, 21, 36, 0.06);
+  overflow: hidden;
 }
 
 .sol-bar {
-  flex: 1;
-  max-width: 36px;
+  display: block;
+  width: 100%;
   height: var(--h);
-  border-radius: 8px 8px 4px 4px;
-  background: linear-gradient(180deg, #0f6b73 0%, #0a5a60 100%);
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  padding-bottom: 6px;
-}
-
-.sol-bar span {
-  font-size: 0.65rem;
-  color: rgba(255, 255, 255, 0.85);
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #13858f 0%, #0b5a61 100%);
 }
 
 .sol-bar-alt {
-  background: linear-gradient(180deg, #c4891e 0%, #a67216 100%);
+  background: linear-gradient(180deg, #d99b26 0%, #b57b14 100%);
+}
+
+.sol-bar-col span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--soft);
 }
 
 .sol-insights-label {
-  margin: 10px 0 0;
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid #eef2f5;
   text-align: center;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   color: var(--soft);
   font-weight: 500;
 }
@@ -2797,7 +3019,7 @@ main.soft-band {
 
   .hero {
     min-height: auto;
-    padding: 108px 16px 0;
+    padding: 112px 16px 0;
   }
 
   .hero h1 {
@@ -2805,63 +3027,26 @@ main.soft-band {
   }
 
   .hero-stage {
-    height: min(52vh, 440px);
+    height: auto;
+    min-height: 430px;
+    padding-top: 24px;
     width: 100%;
   }
 
   .hero-phone-wrap {
-    width: min(58%, 220px);
+    width: min(82%, 280px);
+    margin-bottom: -10px;
   }
 
-  .hero-float {
-    min-width: 0;
-    padding: 10px 12px;
-    gap: 8px;
+  .ic-phone {
+    transform: none;
   }
 
-  .hero-float-icon {
-    width: 32px;
-    height: 32px;
-    border-radius: 10px;
-    font-size: 0.95rem;
-  }
-
-  .hero-float strong {
-    font-size: 0.82rem;
-  }
-
-  .hero-float small {
-    font-size: 0.7rem;
-  }
-
-  .hero-float-tl {
-    top: 8%;
-    left: 0;
-  }
-
-  .hero-float-tr {
-    top: 14%;
-    right: 0;
-  }
-
-  .hero-float-bl {
-    bottom: 18%;
-    left: 0;
-  }
-
+  .hero-float-tl,
+  .hero-float-tr,
+  .hero-float-bl,
   .hero-float-br {
-    bottom: 24%;
-    right: 0;
-  }
-
-  .hero-float-chip {
-    top: 38%;
-    right: 2%;
-    padding: 8px 10px;
-  }
-
-  .hero-float-chip strong {
-    font-size: 0.8rem;
+    display: none;
   }
 
   .hero-blob,

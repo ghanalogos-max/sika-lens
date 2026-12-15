@@ -1,5 +1,6 @@
 {
-  "ios": "1.1.1",
-  "android": "1.1.1",
-  "message": "SikaLens 1.1.1 is on the store — subscription amounts, custom wallets, and more. Update to get the latest."
+  "ios": "1.1.4",
+  "android": "1.1.4",
+  "force": true,
+  "message": "SikaLens 1.1.4 is required. Update to keep your MoMo and bank records opening."
 }
